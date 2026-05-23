@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChatWave</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="app-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">ChatWave</span>
+        </div>
+        <button class="new-chat-btn" onclick="clearChat()">+ New</button>
+      </div>
+
+      <div class="contact-list">
+        <div class="contact active">
+          <div class="avatar bot-avatar">AI</div>
+          <div class="contact-info">
+            <span class="contact-name">Nova Bot</span>
+            <span class="contact-status">● Online</span>
+          </div>
+        </div>
+        <div class="contact muted">
+          <div class="avatar">JD</div>
+          <div class="contact-info">
+            <span class="contact-name">John Doe</span>
+            <span class="contact-status">● Away</span>
+          </div>
+        </div>
+        <div class="contact muted">
+          <div class="avatar">SM</div>
+          <div class="contact-info">
+            <span class="contact-name">Sara M.</span>
+            <span class="contact-status">○ Offline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="user-badge">
+          <div class="avatar me-avatar">ME</div>
+          <span>You</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Chat -->
+    <main class="chat-main">
+
+      <!-- Top Bar -->
+      <header class="chat-header">
+        <div class="header-left">
+          <div class="avatar bot-avatar pulse">AI</div>
+          <div>
+            <div class="header-name">Nova Bot</div>
+            <div class="header-sub">Typing...</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" title="Clear Chat" onclick="clearChat()">🗑️</button>
+          <button class="icon-btn" title="Info">ℹ️</button>
+        </div>
+      </header>
+
+      <!-- Messages -->
+      <div class="chat-body" id="chatBody">
+        <div class="date-divider"><span>Today</span></div>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="typing-indicator" id="typingIndicator">
+        <div class="typing-bubble">
+          <span></span><span></span><span></span>
+        </div>
+        <small>Nova is typing…</small>
+      </div>
+
+      <!-- Input -->
+      <footer class="chat-footer">
+        <div class="input-row">
+          <button class="attach-btn">📎</button>
+          <div class="input-wrap">
+            <input
+              type="text"
+              id="msgInput"
+              placeholder="Type a message…"
+              autocomplete="off"
+            />
+          </div>
+          <button class="send-btn" id="sendBtn">
+            <span class="send-icon">➤</span>
+          </button>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
